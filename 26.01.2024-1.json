@@ -1,0 +1,25 @@
+{
+    "name": "Daniel Galloway",
+    "age": 105,
+    "address": {
+        "street": "Joshua Land",
+        "city": "North Julie",
+        "state": "Maine",
+        "zip": "28949"
+    },
+    "contact": {
+        "phone": "622-575-1851x061",
+        "servicePhone": "800441579"
+    },
+    "birthday": "1920-21-09",
+    "ip": "121.4.213.116",
+    "foo": "bar",
+    "profile": {
+        "about": "Attack voice purpose effect group. Movie party itself despite attention wife well.\nFood specific success position find much. Ok trade maintain up final without.",
+        "bio": "Course outside truth. Music often least commercial city.\nBoard view according. Bad two hundred partner exactly chair southern."
+    },
+    "currency": [
+        "BBD",
+        "Barbadian dollar"
+    ]
+}
