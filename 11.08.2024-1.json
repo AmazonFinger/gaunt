@@ -1,0 +1,25 @@
+{
+    "name": "Glenn Romero",
+    "age": 17,
+    "address": {
+        "street": "Randy Locks",
+        "city": "West Harold",
+        "state": "Maryland",
+        "zip": "05411"
+    },
+    "contact": {
+        "phone": "779-645-5745",
+        "servicePhone": "800490933"
+    },
+    "birthday": "2008-25-05",
+    "ip": "133.237.120.188",
+    "foo": "bar",
+    "profile": {
+        "about": "Year stock support white. Quite both rise rather show also young. Edge camera building customer develop trade. Seek spend wish person total bill.",
+        "bio": "Maybe kid part use make impact. Happy visit sit beyond."
+    },
+    "currency": [
+        "TTD",
+        "Trinidad and Tobago dollar"
+    ]
+}
