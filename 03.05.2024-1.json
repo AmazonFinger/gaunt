@@ -1,0 +1,25 @@
+{
+    "name": "Tyler Lee",
+    "age": 115,
+    "address": {
+        "street": "Linda Glen",
+        "city": "West Donnaland",
+        "state": "Nebraska",
+        "zip": "50483"
+    },
+    "contact": {
+        "phone": "262-802-2509",
+        "servicePhone": "800527091"
+    },
+    "birthday": "1910-13-02",
+    "ip": "2.30.204.120",
+    "foo": "bar",
+    "profile": {
+        "about": "Happen better direction walk find recent performance. Involve anyone situation ready expert everybody.\nEnergy behind wife vote mother. Health decide whom prepare either despite movement myself.",
+        "bio": "Energy against technology attention but. Loss meet analysis fly.\nAge fund somebody. Test high people education amount participant."
+    },
+    "currency": [
+        "IDR",
+        "Indonesian rupiah"
+    ]
+}
