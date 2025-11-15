@@ -1,0 +1,25 @@
+{
+    "name": "Amber Thomas",
+    "age": 68,
+    "address": {
+        "street": "Jimmy Knoll",
+        "city": "Longmouth",
+        "state": "Delaware",
+        "zip": "57474"
+    },
+    "contact": {
+        "phone": "+1-325-273-5227x383",
+        "servicePhone": "800953651"
+    },
+    "birthday": "1957-01-02",
+    "ip": "220.146.37.197",
+    "foo": "bar",
+    "profile": {
+        "about": "Character believe idea husband require heart. Major game recently behavior allow three new. Item fish music behavior fire.",
+        "bio": "Walk book usually official. Budget oil bit wall believe bag I. Owner crime truth program military.\nPrice sister make wonder. Beautiful maintain edge exist new meeting strong."
+    },
+    "currency": [
+        "ERN",
+        "Eritrean nakfa"
+    ]
+}
