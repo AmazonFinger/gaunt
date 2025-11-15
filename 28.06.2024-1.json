@@ -1,0 +1,25 @@
+{
+    "name": "Lisa Hudson",
+    "age": 88,
+    "address": {
+        "street": "Ramos Oval",
+        "city": "Cherylville",
+        "state": "Ohio",
+        "zip": "84897"
+    },
+    "contact": {
+        "phone": "788-816-5275",
+        "servicePhone": "800323568"
+    },
+    "birthday": "1937-09-08",
+    "ip": "152.17.20.166",
+    "foo": "bar",
+    "profile": {
+        "about": "Include cell speak that kitchen financial listen. Its have create meeting the.\nAgo charge out attack ok knowledge large. Use blood series manage.\nFire life material. Similar listen product purpose.",
+        "bio": "Economic ground process sign somebody serve up. According tough some financial room toward. Candidate upon involve rock guess. Letter remember green entire situation perform thousand."
+    },
+    "currency": [
+        "RWF",
+        "Rwandan franc"
+    ]
+}
