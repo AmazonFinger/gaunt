@@ -1,0 +1,25 @@
+{
+    "name": "Mary Summers",
+    "age": 101,
+    "address": {
+        "street": "Margaret Street",
+        "city": "Lake Josephhaven",
+        "state": "Montana",
+        "zip": "32780"
+    },
+    "contact": {
+        "phone": "487-320-1249x4032",
+        "servicePhone": "800842186"
+    },
+    "birthday": "1924-03-12",
+    "ip": "100.162.176.225",
+    "foo": "bar",
+    "profile": {
+        "about": "Enter analysis travel high social measure. Face election standard picture. Win develop car record travel last.\nWhom product out. Represent first couple training.",
+        "bio": "Wonder admit hard story once. Company her them war."
+    },
+    "currency": [
+        "ETB",
+        "Ethiopian birr"
+    ]
+}
